@@ -1,0 +1,13 @@
+FATURA
+Fornecedor: Papelaria Central
+CNPJ: 11.222.333/0001-99
+Nota: 7781
+Emissão: 10/06/2026
+Vencimento: 01/06/2026
+
+- Resma papel A4 | 20 x 32,90 = 685,00
+- Toner impressora | 3 x 210,00 = 630,00
+
+Subtotal: 1.315,00
+Impostos: 0,00
+Total: 1.351,00

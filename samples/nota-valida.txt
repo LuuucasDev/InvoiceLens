@@ -1,0 +1,14 @@
+NOTA FISCAL DE SERVIÇO
+Fornecedor: Nuvem Azul Tecnologia LTDA
+CNPJ: 11.222.333/0001-81
+Nota: NFS-2026-00042
+Emissão: 02/06/2026
+Vencimento: 02/07/2026
+
+- Hospedagem cloud (mensal) | 1 x 1.200,00 = 1.200,00
+- Suporte técnico 24x7 | 10 x 85,00 = 850,00
+- Certificado SSL | 2 x 75,00 = 150,00
+
+Subtotal: 2.200,00
+Impostos: 132,00
+Total: 2.332,00

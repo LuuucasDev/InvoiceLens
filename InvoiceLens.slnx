@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InvoiceLens.Api/InvoiceLens.Api.csproj" />
+    <Project Path="src/InvoiceLens.Core/InvoiceLens.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InvoiceLens.Tests/InvoiceLens.Tests.csproj" />
+  </Folder>
+</Solution>
